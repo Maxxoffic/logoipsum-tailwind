@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite App</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lato:wght@400;700&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap">
+  </head>
+  <body class="px-4 lg:px-25 xl:px-45">
+    <header class="flex items-center justify-between mt-[50px] mb-[68px] mx-auto w-[100%]">
+      <img class="h-[40px] w-[150px] sm:w-[200px] md:mr-[60px] lg:m-0" src="./img/logo/logo__general.svg" alt="general_logo">
+      
+      <nav class="hidden md:block">
+        <ul class="flex items-center justify-center gap-7.5 font-bold text-neutral-500/70 lg:gap-12.5 xl:gap-12.5">
+          <li class="text-[var(--black-color)]">Home</li>
+          <li>Features</li>
+          <li>Pricing</li>
+          <li>Blog</li>
+        </ul>
+        <div class="h-0.5 w-12 bg-[var(--active-color)] mt-2"></div>
+      </nav>
+      
+      <button class="text-[13px] font-(DM Sans) font-medium text-white bg-[var(--accent-color)] w-[210px] h-10 mx-2.5 sm:font-bold md:ml-[60px] md:mr-0 lg:m-0">Get Started</button>
+      <img class="w-[40px] md:hidden" src="./img/logo/burger.svg" alt="menu_burger">
+    </header>
+
+    <main>
+      <section class="flex flex-wrap-reverse items-center justify-center md:flex-nowrap">
+        <div>
+          <div class="mt-[15px]">
+            <h1 class="text-[25px] text-[var(--black-color)] font-bold max-w-[430px] tracking-[-2.5px] leading-[35px] sm:text-[34px] md:text-[34px] lg:text-[65px] lg:leading-[60px] xl:text-[80px leading-[77px]">Grow your subscription business</h1>
+            <p class="font-['Mulish', sans-serif] text-[15px] text-[var(--gray-color)] tracking-[-0.63px] leading-[30px] mt-[8px] sm:text-[20px]">Outcome-centered products that reduce churn, optimize pricing, and grow your subscription business end-to-end.</p>
+          </div>
+          <div class="flex relative items-center justify-center mt-[60px] md:justify-start">
+          <button class="h-[60px] w-[150px] bg-[var(--active-color)] text-white font-bold">Get Started</button>
+          <img class="h-[60px] absolute right-0 md:static ml-[40px]" src="./img/down_arrow.png" alt="arrow">
+        </div>    
+        </div>
+          <img class="w-[100%]" src="./img/offer/senior.svg" alt="offer_img">
+      </section>
+
+      <section class="flex flex-wrap items-center justify-around gap-[20px] my-[50px] md:my-[70px]">
+        <img src="./img/logo/logo1.svg" alt="partner">
+        <img src="./img/logo/logo2.svg" alt="partner">
+        <img src="./img/logo/logo3.svg" alt="partner">
+        <img src="./img/logo/logo4.svg" alt="partner">
+        <img src="./img/logo/logo5.svg" alt="partner">
+      </section>
+    </main>
+
+    <footer class="flex flex-col items-center justify-center">
+      <div class="flex justify-center">
+        <img class="h-[120px] relative mt-[55px] mr-[8px]" src="./img/offer/statistic.png" alt="statistic">
+        <img class="md:h-[410px]" src="./img/offer/trainee.svg" alt="trainee">
+      </div>
+      <div class="h-[440px] max-w-[430px] bg-[var(--active-color)] rounded-[10px] flex items-center flex-col py-[20px] mt-[25px]">
+        <h2 class="text-white text-[20px] font-['Lato', sans-serif] font-medium mt-[15px] mb-[30px] sm:text-[30px]">Grow your subscription</h2>
+        <div class="flex flex-wrap justify-center gap-[16px] px-[15px] sm:px-[30px] md:px-[38px]">
+        <input class="h-[60px] w-[100%] rounded-[10px] border-0 p-[16px] bg-white" type="text" placeholder="Location">
+        <input class="h-[60px] w-[100%] rounded-[10px] border-0 p-[16px] bg-white" type="text" placeholder="Type">
+        <input class="h-[60px] w-[100%] rounded-[10px] border-0 p-[16px] bg-white" type="text" placeholder="Date">
+        <button class="h-[60px] w-[200px] bg-[var(--accent-color)] text-white rounded-[10px] font-['Lato', sans-serif] font-bold mt-[24px]">SEND</button>        
+      </div>
+
+      </div>
+    </footer>
+
+
+
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-sm: 30rem;   /* 480px */
+  --breakpoint-md: 48rem;   /* 768px */
+  --breakpoint-lg: 61rem;   /* 976px */
+  --breakpoint-xl: 90rem;   /* 1440px */
+}
+
+:root {
+  --active-color: #5454D4;
+  --accent-color: #FF7143;
+  --gray-color: #696871;
+  --black-color: #19191B;
+  --blue-color: #1D293F;
+
+
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;  
+}
+
+button {
+  border-radius: 10px;
+}
